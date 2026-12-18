@@ -7,11 +7,11 @@ export const personal = {
   name: 'Astha Verma',
   headline: 'Robotics & AI Engineer',
   location: 'Ahmedabad, Gujarat, India',
-  phone: '',
   email: 'astha.verma2909@gmail.com',
   universityEmail: '25mir028@nirmauni.ac.in',
-  linkedin: 'https://www.linkedin.com/in/astha-verma-70a37a240/',
+  linkedin: 'https://www.linkedin.com/in/verma-astha-0904x',
   github: 'https://github.com/asthasprojecthub',
+  languages: ['English', 'Hindi', 'Gujarati'],
   summary:
     'M.Tech Robotics & AI student building intelligent systems across computer vision, autonomous navigation, embedded control, and full-stack applications.',
 };
@@ -53,7 +53,7 @@ export const skillGroups = [
 
 export const education = [
   {
-    period: '2025 — Present',
+    period: '2025 — 2027',
     title: 'M.Tech — Robotics & Artificial Intelligence',
     institution: 'Nirma University',
     result: 'CGPA: 7.95',
@@ -79,25 +79,33 @@ export const education = [
     period: '2017 — 2019',
     title: 'Secondary School',
     institution: 'Shree Gujarat Vidyut Board Vidhyalaya · GSEB',
-    result: '75.85%',
+    result: '75.83%',
     description: 'Completed secondary education under the Gujarat Secondary Education Board.',
   },
 ];
 
 export const experience = [
   {
+    period: 'May 2026 — Jul 2026',
+    role: 'AI Intern',
+    company: 'Nexus Automech Pvt. Ltd.',
+    skills: ['AI Agents', 'RAG', 'Google Gemini', 'MERN Stack', 'Python', 'Industrial Automation'],
+    description:
+      'Built a full-stack web dashboard for internal operations, workflow management, and data visualization. Developing a Gemini-powered conversational AI chatbot with retrieval-based techniques for product recommendations and technical support on an industrial-automation e-commerce platform, plus an AI quality-control agent that analyses fabrication drawings and generates automated QC checklists.',
+  },
+  {
     period: 'Jan 2025 — Apr 2025',
     role: 'Full Stack Development Intern',
     company: 'KnackTech',
-    skills: ['Full Stack Development', 'Testing & Debugging', 'Team Collaboration'],
+    skills: ['MERN Stack', 'ReactJS', 'Node.js', 'MongoDB', 'Agile Workflow', 'Testing & Debugging'],
     description:
       'Worked in a structured, milestone-driven development environment. Collaborated on testing, debugging, functional validation, technical communication, and project reporting in a Wipro-certified company.',
   },
   {
     period: 'Jul 2024 — Aug 2024',
-    role: 'Web Development Intern',
+    role: 'Web Development & Software Training',
     company: 'QSpiders',
-    skills: ['Web Development', 'SDLC', 'Problem Solving'],
+    skills: ['HTML', 'CSS', 'JavaScript', 'Java', 'SQL', 'SDLC'],
     description:
       'Gained practical exposure to the software development life cycle, requirement understanding, feature validation, debugging, team communication, and technical documentation.',
   },
@@ -107,11 +115,12 @@ export const projects = [
   {
     id: 'auditorium-robot',
     title: 'Auditorium Service Robot',
-    period: 'Jan 2026 — Present',
+    period: 'Jan 2026 — Apr 2026',
     category: 'Robotics',
+    teamSize: 1,
     image: auditoriumRobot,
     visual: null,
-    metric: 'Ongoing',
+    metric: 'Omni-directional',
     skills: ['Omni-wheel Kinematics', 'Arduino', 'Embedded C', 'Real-time Control'],
     description:
       'Developing an autonomous omni-directional service robot with microcontroller-based control, sensor integration, motor control, wireless communication, real-time navigation, and gesture-based human–robot interaction.',
@@ -121,6 +130,7 @@ export const projects = [
     title: 'Face Emotion Recognition',
     period: 'Mar 2026 — Apr 2026',
     category: 'AI',
+    teamSize: 1,
     visual: 'emotion',
     metric: '89% accuracy',
     skills: ['Python', 'CNN', 'OpenCV', 'Real-time Vision'],
@@ -143,6 +153,7 @@ export const projects = [
     title: 'Pothole Detection',
     period: 'Sep 2025 — Oct 2025',
     category: 'AI',
+    teamSize: 1,
     visual: 'pothole',
     metric: '79% accuracy',
     skills: ['YOLOv8', 'CNN', 'Python', 'Computer Vision'],
@@ -154,6 +165,7 @@ export const projects = [
     title: 'AI-Based Stress Detection',
     period: 'Aug 2025 — Dec 2025',
     category: 'AI',
+    teamSize: 1,
     image: stressDetection,
     visual: null,
     metric: 'Multi-sensor',
@@ -166,6 +178,7 @@ export const projects = [
     title: 'Obstacle Avoidance & Path Following Rover',
     period: 'Sep 2025 — Oct 2025',
     category: 'Robotics',
+    teamSize: 5,
     image: rover,
     visual: null,
     metric: 'Autonomous',
@@ -198,8 +211,9 @@ export const projects = [
   {
     id: 'inverted-pendulum',
     title: 'AI-Based Inverted Pendulum Control',
-    period: 'Jul 2024 — Nov 2024',
+    period: 'Jul 2025 — Nov 2025',
     category: 'AI',
+    teamSize: 1,
     image: invertedPendulum,
     visual: null,
     metric: 'Simulation',

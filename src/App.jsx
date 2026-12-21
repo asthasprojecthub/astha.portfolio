@@ -262,7 +262,7 @@ function App() {
 
       <header className={`topbar ${scrolled ? 'scrolled' : ''} ${menuOpen ? 'menu-open' : ''}`}>
         <a className="topbar-brand" href="#home" onClick={(event) => scrollToSection(event, 'home')}>
-          <img className="brand-logo" src={avLogo} alt="" width="284" height="385" />
+          <img className="brand-logo" src={avLogo} alt="" width="598" height="314" />
           <span className="brand-text">
             <strong>{personal.name}</strong>
             <span>Intelligent systems builder</span>
@@ -493,7 +493,7 @@ function App() {
           </ul>
 
           <div className="contact-mark reveal" aria-hidden="true" style={{ '--delay': '180ms' }}>
-            <img src={avLogo} alt="" width="284" height="385" />
+            <img src={avLogo} alt="" width="598" height="314" />
           </div>
         </section>
       </main>

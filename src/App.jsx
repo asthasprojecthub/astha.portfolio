@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import portrait from './assets/astha-cutout.webp';
+import avLogo from './assets/av-logo.png';
 import {
   education,
   experience,
@@ -261,8 +262,11 @@ function App() {
 
       <header className={`topbar ${scrolled ? 'scrolled' : ''} ${menuOpen ? 'menu-open' : ''}`}>
         <a className="topbar-brand" href="#home" onClick={(event) => scrollToSection(event, 'home')}>
-          <strong>{personal.name}</strong>
-          <span>Intelligent systems builder</span>
+          <img className="brand-logo" src={avLogo} alt="" width="284" height="385" />
+          <span className="brand-text">
+            <strong>{personal.name}</strong>
+            <span>Intelligent systems builder</span>
+          </span>
         </a>
 
         <nav className={`topbar-nav ${menuOpen ? 'open' : ''}`} aria-label="Primary navigation">
@@ -489,7 +493,7 @@ function App() {
           </ul>
 
           <div className="contact-mark reveal" aria-hidden="true" style={{ '--delay': '180ms' }}>
-            <span>AV</span>
+            <img src={avLogo} alt="" width="284" height="385" />
           </div>
         </section>
       </main>

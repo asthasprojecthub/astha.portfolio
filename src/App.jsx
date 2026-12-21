@@ -259,7 +259,7 @@ function App() {
     <div className="site">
       <div className="grain" aria-hidden="true" />
 
-      <header className={`topbar ${scrolled ? 'scrolled' : ''}`}>
+      <header className={`topbar ${scrolled ? 'scrolled' : ''} ${menuOpen ? 'menu-open' : ''}`}>
         <a className="topbar-brand" href="#home" onClick={(event) => scrollToSection(event, 'home')}>
           <strong>{personal.name}</strong>
           <span>Intelligent systems builder</span>

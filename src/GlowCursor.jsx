@@ -7,13 +7,11 @@ const INTERACTIVE = 'a, button, [role="button"], input, textarea, select, label'
  * The native cursor stays visible; this only adds light around it.
  */
 export default function GlowCursor() {
-  const dotRef = useRef(null);
   const haloRef = useRef(null);
 
   useEffect(() => {
-    const dot = dotRef.current;
     const halo = haloRef.current;
-    if (!dot || !halo) return undefined;
+    if (!halo) return undefined;
 
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const target = { x: -200, y: -200 };
@@ -22,10 +20,9 @@ export default function GlowCursor() {
     let hideTimer = 0;
 
     const render = () => {
-      const ease = reduceMotion ? 1 : 0.16;
+      const ease = reduceMotion ? 1 : 0.1;
       haloPos.x += (target.x - haloPos.x) * ease;
       haloPos.y += (target.y - haloPos.y) * ease;
-      dot.style.transform = `translate3d(${target.x}px, ${target.y}px, 0)`;
       halo.style.transform = `translate3d(${haloPos.x}px, ${haloPos.y}px, 0)`;
       const settled = Math.abs(target.x - haloPos.x) < 0.1 && Math.abs(target.y - haloPos.y) < 0.1;
       frame = settled ? 0 : requestAnimationFrame(render);
@@ -92,7 +89,6 @@ export default function GlowCursor() {
   return (
     <div className="glow-cursor" aria-hidden="true">
       <div ref={haloRef} className="glow-cursor-halo" />
-      <div ref={dotRef} className="glow-cursor-dot" />
     </div>
   );
 }

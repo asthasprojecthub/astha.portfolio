@@ -501,7 +501,10 @@ function App() {
       </main>
 
       <footer className="footer">
-        <span>© {new Date().getFullYear()} {personal.name}</span>
+        <span className="footer-brand">
+          <img src={avLogo} alt="" width="598" height="314" />
+          © {new Date().getFullYear()} {personal.name}
+        </span>
         <span>Robotics · AI · Computer Vision · Embedded</span>
         <a href="#home" onClick={(event) => scrollToSection(event, 'home')}>Back to top ↑</a>
       </footer>

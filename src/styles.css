@@ -165,7 +165,7 @@ p {
 
 .brand-logo {
   display: block;
-  height: 36px;
+  height: 44px;
   width: auto;
   filter: drop-shadow(0 0 8px rgba(90, 104, 176, 0.45));
   transition: transform 0.4s var(--ease);
@@ -1246,12 +1246,22 @@ p {
   position: relative;
 }
 
+/* soft glow pooled behind the monogram */
+.contact-mark::before {
+  content: '';
+  position: absolute;
+  inset: -35% -25%;
+  background: radial-gradient(ellipse at center, rgba(90, 104, 176, 0.32), rgba(28, 32, 88, 0.18) 40%, transparent 70%);
+  filter: blur(20px);
+  pointer-events: none;
+}
+
 .contact-mark img {
+  position: relative;
   display: block;
-  width: clamp(240px, 26vw, 420px);
+  width: clamp(300px, 34vw, 600px);
   height: auto;
-  opacity: 0.85;
-  filter: drop-shadow(0 0 28px rgba(90, 104, 176, 0.35));
+  filter: drop-shadow(0 0 18px rgba(110, 126, 230, 0.55)) drop-shadow(0 0 50px rgba(90, 104, 176, 0.35));
 }
 
 /* ---------- Footer ---------- */
@@ -1264,7 +1274,20 @@ p {
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
+  align-items: center;
   color: var(--dim);
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-brand img {
+  height: 26px;
+  width: auto;
+  filter: drop-shadow(0 0 6px rgba(90, 104, 176, 0.45));
 }
 
 .footer a:hover {
@@ -1648,7 +1671,6 @@ p {
   overflow: hidden;
 }
 
-.glow-cursor-dot,
 .glow-cursor-halo {
   position: absolute;
   top: 0;
@@ -1658,7 +1680,6 @@ p {
   will-change: transform;
 }
 
-.glow-cursor-dot::before,
 .glow-cursor-halo::before {
   content: '';
   position: absolute;
@@ -1667,43 +1688,33 @@ p {
   transition: width 0.35s var(--ease), height 0.35s var(--ease), opacity 0.35s, background 0.35s;
 }
 
-.glow-cursor-dot::before {
-  width: 8px;
-  height: 8px;
-  background: #b9c3ff;
-  box-shadow: 0 0 8px 2px rgba(122, 140, 240, 0.9), 0 0 18px 6px rgba(90, 104, 176, 0.6);
-}
-
 .glow-cursor-halo::before {
-  width: 220px;
-  height: 220px;
-  background: radial-gradient(circle, rgba(110, 126, 230, 0.32) 0%, rgba(90, 104, 176, 0.14) 38%, rgba(28, 32, 88, 0) 70%);
-  mix-blend-mode: screen;
+  width: 560px;
+  height: 560px;
+  background: radial-gradient(circle, rgba(90, 104, 176, 0.16) 0%, rgba(60, 72, 150, 0.08) 35%, rgba(28, 32, 88, 0) 70%);
 }
 
 .glow-cursor-halo.is-hovering::before {
-  width: 300px;
-  height: 300px;
-  background: radial-gradient(circle, rgba(130, 146, 245, 0.42) 0%, rgba(90, 104, 176, 0.18) 40%, rgba(28, 32, 88, 0) 70%);
+  width: 620px;
+  height: 620px;
+  background: radial-gradient(circle, rgba(100, 116, 200, 0.2) 0%, rgba(60, 72, 150, 0.1) 35%, rgba(28, 32, 88, 0) 70%);
 }
 
 .glow-cursor-halo.is-pressed::before {
-  width: 160px;
-  height: 160px;
+  width: 500px;
+  height: 500px;
 }
 
-:root[data-glow='mouse'] .glow-cursor-dot,
 :root[data-glow] .glow-cursor-halo {
   opacity: 1;
 }
 
-.glow-cursor-dot,
 .glow-cursor-halo {
   transition: opacity 0.4s;
 }
 
-/* touch: a bigger bloom under the finger, no dot */
+/* touch: a bigger bloom under the finger */
 :root[data-glow='touch'] .glow-cursor-halo::before {
-  width: 260px;
-  height: 260px;
+  width: 420px;
+  height: 420px;
 }

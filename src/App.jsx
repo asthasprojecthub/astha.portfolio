@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import portrait from './assets/astha-cutout.webp';
 import avLogo from './assets/av-logo.png';
+import GlowCursor from './GlowCursor.jsx';
 import {
   education,
   experience,
@@ -259,6 +260,7 @@ function App() {
   return (
     <div className="site">
       <div className="grain" aria-hidden="true" />
+      <GlowCursor />
 
       <header className={`topbar ${scrolled ? 'scrolled' : ''} ${menuOpen ? 'menu-open' : ''}`}>
         <a className="topbar-brand" href="#home" onClick={(event) => scrollToSection(event, 'home')}>
